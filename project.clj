@@ -5,7 +5,7 @@
             :url  "https://opensource.org/licenses/MIT"}
   :dependencies [[org.clojure/clojure "1.12.8"]
                  [cheshire "6.2.0"]
-                 [clj-http "3.13.1"]
+                 [clj-http "3.14.0"]
                  [criterium/criterium "0.4.6"]
                  [com.wallbrew/brew-bot "3.5.0"]
                  [dj-marky-markov "0.0.3"]
